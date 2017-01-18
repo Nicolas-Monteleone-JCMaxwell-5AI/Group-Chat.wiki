@@ -10,6 +10,7 @@ Programmato in java lavorando sui socket per l'invio dei messaggi come stringhe,
 5.  /nickname = comando per il controllo degli utenti connessi.
 6.  /join <nomestanza> comando per la creazione se non esiste gia la stanza o per la creazioe di una nuova
 7.  /invite <nickname> possibilità di invitare nella propia stanza un utente connesso al server.
+8.  /exit chiude la connessione in modo sicuro.
 
 # **Pacchetto di download contiene**
 - Una cartella 'Server' contenente i .java non compilati per la creazione del server, creazione workers e classe utente
